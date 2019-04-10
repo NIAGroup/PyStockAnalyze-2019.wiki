@@ -1,3 +1,13 @@
+# Brief
+The following wiki is to better prepare everyone for the upcoming session. The base of this
+page has 3 links, of those the first two serve as resources to familiarize yourselves with 
+the content that we'll be practicing Friday. The final link is an instruction set to practice
+your new knowledge from the first 2 links, in your new Sandbox. Please follow the instructions
+included in the link.
+
+Once you're comfortable, feel free to practice as much as you like. 
+ENJOY!
+
 # Objectives
 1. Learn about the work environment
 2. To become familiar with the fundamentals of the Django framework
