@@ -19,12 +19,20 @@ ENJOY!
 # PyStockAnalyze Environment Cheat Sheet
 
 ## Repository Organization
-*TBD*
+*TBD* | Will add figures here tonight
 
-# Git Flow Cheat Sheet
+## Assigning Issues
+* The following link shows you how to assign yourself to tasks
+
+https://help.github.com/en/articles/assigning-issues-and-pull-requests-to-other-github-users
+
+## Git Flow Cheat Sheet
+* Navigate to the following issue, assign it to yourself, and complete the videos/exercises
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/33
 
 # Django Framework Overview
+* Navigate to the following link and complete the instructions in the video series
+
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/20
 
 # First Django Sandbox Exercise
@@ -79,12 +87,10 @@ Fast-forward
 ```
 
 * After this, cd into **src/sandbox** to start working on the two exercises provided by the following URL
-
+* Assign yourself to the issue
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/11
 
-* Assign yourself to the issue to indicate that you're working on it; Instructions on how to do so are at the following link:
 
-https://help.github.com/en/articles/assigning-issues-and-pull-requests-to-other-github-users
 
 
 
