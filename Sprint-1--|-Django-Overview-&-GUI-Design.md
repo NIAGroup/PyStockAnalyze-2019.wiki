@@ -19,6 +19,7 @@ ENJOY!
 # PyStockAnalyze Environment Cheat Sheet
 
 ## Repository Organization
+*TBD*
 
 # Git Flow Cheat Sheet
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/33
