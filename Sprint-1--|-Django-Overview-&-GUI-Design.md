@@ -79,8 +79,11 @@ Fast-forward
 ```
 
 * After this, cd into **src/sandbox** to start working on the two exercises provided by the following URL
+
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/11
+
 * Assign yourself to the issue to indicate that you're working on it; Instructions on how to do so are at the following link:
+
 https://help.github.com/en/articles/assigning-issues-and-pull-requests-to-other-github-users
 
 
