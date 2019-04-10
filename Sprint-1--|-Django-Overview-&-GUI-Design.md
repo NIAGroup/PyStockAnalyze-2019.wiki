@@ -7,7 +7,7 @@ included in the link.
 
 Once you're comfortable, feel free to practice as much as you like. The Sandbox can be found here:
  
-ENJOY!
+**ENJOY!**
 
 # Objectives
 1. Learn about the work environment
