@@ -50,15 +50,38 @@ git pull
 
 # Move files back into localenv folder
 mv $PROJ_LOCALENV_TMPDIR/*.py $PROJ_LOCALENV_DIR
+rm $PROJ_LOCALENV_TMPDIR -rf
 ```
 * Run script while in the repository
 ```
 ./resynchronize_repository.sh
 ```
+* The terminal should print something like the following:
+```
+$ ./resynchronize_repository.sh
+Updating 3e0202f..a53e933
+Fast-forward
+ .gitignore                                         |  2 +-
+ src/pysdjango/pysdjango/localenv/.gitignore        |  2 ++
+ src/pysdjango/pysdjango/localenv/README.md         |  8 +++++
+ src/pysdjango/pysdjango/localenv/localapikeys.py   | 36 ----------------------
+ src/pysdjango/pysdjango/localenv/localuser.py      | 35 ---------------------
+ src/pysdjango/pysdjango/localenv/localwebproxy.py  | 34 --------------------
+ .../localenv/__init__.py => sandbox/README.md}     |  0
+ tools/build_env.sh                                 | 23 +-------------
+ 8 files changed, 12 insertions(+), 128 deletions(-)
+ create mode 100644 src/pysdjango/pysdjango/localenv/.gitignore
+ create mode 100644 src/pysdjango/pysdjango/localenv/README.md
+ delete mode 100644 src/pysdjango/pysdjango/localenv/localapikeys.py
+ delete mode 100644 src/pysdjango/pysdjango/localenv/localuser.py
+ delete mode 100644 src/pysdjango/pysdjango/localenv/localwebproxy.py
+ rename src/{pysdjango/pysdjango/localenv/__init__.py => sandbox/README.md} (100%)
+```
 
-
+* After this, cd into **src/sandbox** to start working on the two exercises provided by the following URL
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/11
-
+* Assign yourself to the issue to indicate that you're working on it; Instructions on how to do so are at the following link:
+https://help.github.com/en/articles/assigning-issues-and-pull-requests-to-other-github-users
 
 
 
