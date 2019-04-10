@@ -1,1 +1,4 @@
-Welcome to the PyStockAnalyze wiki!
+Welcome to the Python Stock Analysis Project Wiki.
+We will be uploading notes, documentation, cheat sheets, and instructions onto this Wiki that will aid you in following along with the project.
+
+[Sprint 1 | Django Overview & GUI Design](https://github.com/NIAGroup/PyStockAnalyze-2019/wiki/Sprint-1--%7C-Django-Overview-&-GUI-Design)
