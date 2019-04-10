@@ -27,8 +27,9 @@ https://github.com/NIAGroup/PyStockAnalyze-2019/issues/33
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/20
 
 # First Django Sandbox Exercise
-NOTE: SANDBOX PRACTICE SHOULD BE DONE WITHIN THE SANDBOX FOLDER, FOUND IN THE FOLLOWING FOLDER 
-IN YOUR REPOSITORY: *src/sandbox* 
+**NOTE: SANDBOX PRACTICE SHOULD BE DONE WITHIN THE SANDBOX FOLDER, FOUND IN THE FOLLOWING FOLDER 
+IN YOUR REPOSITORY: **
+**src/sandbox** 
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/11
 
 
