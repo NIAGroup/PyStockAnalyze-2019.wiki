@@ -35,7 +35,7 @@ The goal of the sandbox exercise is to start working on online Django learning m
 To setup your environment to support the new sandbox area:
 * Navigate to your repository while in Git Bash
 * Copy the following code into a script called resynchronize_repository
-```PROJ_ROOT_DIR=$(git rev-parse --show-toplevel)
+``PROJ_ROOT_DIR=$(git rev-parse --show-toplevel)
 PROJ_LOCALENV_TMPDIR=$PROJ_ROOT_DIR/build/localenv_temp
 PROJ_LOCALENV_DIR=$PROJ_ROOT_DIR/src/pysdjango/pysdjango/localenv
 
@@ -47,7 +47,7 @@ mv $PROJ_LOCALENV_DIR/*.py $PROJ_LOCALENV_TMPDIR
 git pull
 
 # Move files back into localenv folder
-mv $PROJ_LOCALENV_TMPDIR/*.py $PROJ_LOCALENV_DIR```
+mv $PROJ_LOCALENV_TMPDIR/*.py $PROJ_LOCALENV_DIR``
 
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/11
 
