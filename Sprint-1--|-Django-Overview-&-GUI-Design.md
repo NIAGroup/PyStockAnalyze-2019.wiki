@@ -9,7 +9,7 @@ Once you're comfortable, feel free to practice as much as you like. The Sandbox 
  
 **ENJOY!**
 
-# Objectives
+## Objectives
 1. Learn about the work environment
 2. To become familiar with the fundamentals of the Django framework
 3. Obtain a working knowledge of the collaboration flow (git flow) that will be used for the project
