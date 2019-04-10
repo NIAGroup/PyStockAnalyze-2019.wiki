@@ -5,7 +5,8 @@ the content that we'll be practicing Friday. The final link is an instruction se
 your new knowledge from the first 2 links, in your new Sandbox. Please follow the instructions
 included in the link.
 
-Once you're comfortable, feel free to practice as much as you like. 
+Once you're comfortable, feel free to practice as much as you like. The Sandbox can be found here:
+ 
 ENJOY!
 
 # Objectives
@@ -26,6 +27,8 @@ https://github.com/NIAGroup/PyStockAnalyze-2019/issues/33
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/20
 
 # First Django Sandbox Exercise
+NOTE: SANDBOX PRACTICE SHOULD BE DONE WITHIN THE SANDBOX FOLDER, FOUND IN THE FOLLOWING FOLDER 
+IN YOUR REPOSITORY: *src/sandbox* 
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/11
 
 
