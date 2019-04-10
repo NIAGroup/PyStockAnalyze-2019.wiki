@@ -28,9 +28,27 @@ https://github.com/NIAGroup/PyStockAnalyze-2019/issues/33
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/20
 
 # First Django Sandbox Exercise
-**NOTE**: SANDBOX PRACTICE SHOULD BE DONE WITHIN THE SANDBOX FOLDER, FOUND IN THE FOLLOWING FOLDER 
-IN YOUR REPOSITORY:
-**src/sandbox** 
+The goal of the sandbox exercise is to start working on online Django learning modules without corrupting the project being worked on in the PyStockAnalyze sessions.
+* The project being worked on is stored in the **src/pysdjango/pysdjango** folder
+* The sandbox area is stored in the **src/sandbox** folder--all exercises should be done in this folder
+
+To setup your environment to support the new sandbox area:
+* Navigate to your repository while in Git Bash
+* Copy the following code into a script called resynchronize_repository
+`PROJ_ROOT_DIR=$(git rev-parse --show-toplevel)
+PROJ_LOCALENV_TMPDIR=$PROJ_ROOT_DIR/build/localenv_temp
+PROJ_LOCALENV_DIR=$PROJ_ROOT_DIR/src/pysdjango/pysdjango/localenv
+
+# Move unsaved versions of files in localenv folder to build folder temporarily
+mkdir $PROJ_LOCALENV_TMPDIR
+mv $PROJ_LOCALENV_DIR/*.py $PROJ_LOCALENV_TMPDIR
+
+# Pull from remote origin
+git pull
+
+# Move files back into localenv folder
+mv $PROJ_LOCALENV_TMPDIR/*.py $PROJ_LOCALENV_DIR`
+
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/11
 
 
