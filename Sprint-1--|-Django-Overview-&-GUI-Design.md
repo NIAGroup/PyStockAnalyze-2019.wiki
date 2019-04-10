@@ -52,7 +52,9 @@ git pull
 mv $PROJ_LOCALENV_TMPDIR/*.py $PROJ_LOCALENV_DIR
 ```
 * Run script while in the repository
-`./resynchronize_repository.sh`
+```
+./resynchronize_repository.sh
+```
 
 
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/11
