@@ -1,1 +1,1 @@
-NIA Stem (c) 2019
+NIA STEM Club (c) 2019
