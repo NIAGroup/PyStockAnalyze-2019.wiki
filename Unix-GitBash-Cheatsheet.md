@@ -17,75 +17,76 @@ If you have any questions, please feel free to reach out.
 
 alias - create a command variable -
 
-e.g. `alias subl='ApplicationsFolder/TextEditorsFolder/Sublime.exe'`
+ e.g. `alias subl='ApplicationsFolder/TextEditorsFolder/Sublime.exe'`
 
 cat - display the contents (i.e. text) of a file - 
 
-e.g. `cat FileWithText.txt` 
+ e.g. `cat FileWithText.txt` 
 
 cd - change directory - 
 
-e.g. `cd MainFolder/SubFolder/SubSubFolder`
+ e.g. `cd MainFolder/SubFolder/SubSubFolder`
 
-e.g. `cd ..` (this moves up to the previous folder) 
+ e.g. `cd ..` (this moves up to the previous folder) 
 
-e.g. `cd ../../..` (this moves up to the 3 previous folders) 
+ e.g. `cd ../../..` (this moves up to the 3 previous folders) 
 
 clear - clear the terminal view -
 
-e.g. `clear`
+ e.g. `clear`
 
 cp - copy file or directory - 
 
-e.g. `cp FileName.txt NewDirectory/FileName.txt`
+ e.g. `cp FileName.txt NewDirectory/FileName.txt`
 
 ls - list files & subdirectories -
 
-e.g. `ls` (list files in current directory)
+ e.g. `ls` (list files in current directory)
 
-e.g. `ls -a` (list files in current directory including hidden files, .bashrc is a hidden file)
+ e.g. `ls -a` (list files in current directory including hidden files, .bashrc is a hidden file)
 
-e.g. `ls SpecificFolder/SpecificSubFolder` (list files in specified directory)
+ e.g. `ls SpecificFolder/SpecificSubFolder` (list files in specified directory)
 
-mkdir - make directory -
+mkdir - make directory
 
-e.g. `mkdir NewDirectoryName`
+ e.g. `mkdir NewDirectoryName`
 
 mv - rename or move files or directories
 
-e.g. `mv CurrentDirectory/FileName.txt NewDirectory/FileName.txt`
-e.g. `mv OldFileName.txt NewFileName.txt`
+ e.g. `mv CurrentDirectory/FileName.txt NewDirectory/FileName.txt`
+
+ e.g. `mv OldFileName.txt NewFileName.txt`
 
 pwd - display present work directory
 
-e.g. `pwd`
+ e.g. `pwd`
 
 rm - remove files or directories
 
-e.g. `rm MyFile`
+ e.g. `rm MyFile`
 
-**NOTE:** When removing directories, if the directory is not empty this command will throw an error stating
+ **NOTE:** When removing directories, if the directory is not empty this command will throw an error stating
           the directory that you desire to remove contains data. If you still need wish to remove the directory
           along with of its contents, simply add -rf to your command: 
           `rm -rf MyDirectory`
 
 source - reads and executes the commands within a shell script
 
-e.g. `source .bashrc`
+ e.g. `source .bashrc`
 
-**NOTE:** shell scripts are files that contain a series of unix commands that the user desires to be
+ **NOTE:** shell scripts are files that contain a series of unix commands that the user desires to be
           be completed. This is usually done to set environments up and/or complete repetitive tasks
           quickly with one command, instead of executing each command one-by-one.
 
 touch - create a new file
 
-e.g. `touch newfile.txt`
+ e.g. `touch newfile.txt`
 
 vi - open text editor
 
-e.g. `vi FileToEdit.txt`
+ e.g. `vi FileToEdit.txt`
 
-**NOTE** The vi editor has a few commands within it, so if you choose to use this as a quick editor
+ **NOTE** The vi editor has a few commands within it, so if you choose to use this as a quick editor
          here are a few commands to operate within the vi editor:
 
          * `i` must be clicked to begin inserting text in the file
