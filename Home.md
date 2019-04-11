@@ -4,4 +4,4 @@ We will be uploading notes, documentation, cheat sheets, and instructions onto t
 
 [Sprint 1 | Django Overview & GUI Design](https://github.com/NIAGroup/PyStockAnalyze-2019/wiki/Sprint-1--%7C-Django-Overview-&-GUI-Design)
 
-[Cheatsheet | Linux & Git](https://github.com/NIAGroup/PyStockAnalyze-2019/wiki/Unix-GitBash-Cheatsheet)
+[Cheatsheet | Unix & GitBash](https://github.com/NIAGroup/PyStockAnalyze-2019/wiki/Unix-GitBash-Cheatsheet)
