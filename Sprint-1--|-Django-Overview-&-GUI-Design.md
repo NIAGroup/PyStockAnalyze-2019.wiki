@@ -20,6 +20,8 @@ Once you're comfortable, feel free to practice as much as you like. The Sandbox 
 
 ## Repository Organization
 *TBD* | Will add figures here tonight
+![PyStockAnalyze repository directory structure](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/folder_structure.png)
+
 
 ## Assigning Issues
 * The following link shows you how to assign yourself to tasks
