@@ -25,7 +25,9 @@ This implies that our Django applications will be comprised of the following fil
 * **templates/** - Web display template files
 
 A diagram of all the components of an application in PyStockAnalyze:
+
 ![Feature structure](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/app-structure.png)
+
 * **View** encapsulates all of the collateral associated with viewing the dashboard for your application--the test front end
 * **Core** includes all functional code that is not specifically geared toward django functionality--for instance, libraries that are created to handle specific data processing along with relevant user-implemented algorithms and utility functions and classes
 * **API** is the interface logic that creates a REST API front end for the application
