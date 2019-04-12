@@ -80,9 +80,39 @@ git checkout feature/<feature_name>
 # 5 | Useful Git Commands
 GitHub is a powerful version management system that can be somewhat daunting to use at times. However, most productive work can be done by using a very small subset of the commands available in git. We've listed some of those key commands here (along with comments describing the commands):
 ```
-git fetch # Grabs all the history updates from the remote repository
-git pull # Grabs all the history updates from the remote repository and attempts to merge them into your repository
+# Check current repository status (list committed vs uncommitted files, etc):
+git status
 
+# Stage file(s) to be added into next commit
+git add <file>
+git add <folder/*>
+git add *
+
+# Remove file from staging for commit
+git reset <file>
+
+# Remove file from repository history
+git rm <file>
+
+# Grab history updates from remote repository
+git fetch
+
+# Grabs history updates from remote repository and merge them
+git pull
+
+# Submit branch_1's changes to remote
+git checkout branch_1
+git push
+
+# List all available local branches
+git branch
+
+# List all branches, including remote branches
+git branch -r
+
+# Merge updates from branch_1 into branch_2
+git checkout branch_2
+git merge branch_1
 ```
 
 # 6 | Validating Feature
