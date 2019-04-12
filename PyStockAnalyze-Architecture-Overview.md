@@ -15,6 +15,11 @@ Each of these features will be referred to as an application or a feature cluste
 ![alpha vantage api logo](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/alphavantage-api.png)
 
 # Feature Cluster
+The term *feature cluster* is being used to refer to a contained independent Django application. Therefore, the structure of a feature cluster follows that of a reusable Django application:
+* https://docs.djangoproject.com/en/2.2/intro/reusable-apps/
 
-
-The term *feature cluster* is being used to refer to each of the features pr
+This implies that our Django applications will be comprised of the following files:
+* **__init__.py** - included in all folders to indicate that python code is in that path and may be referenced via package notation
+* **models.py** - ORM data models
+* **static/** - Static content such as image files, scripts, and CSS files
+* **templates/** - Web display template files
