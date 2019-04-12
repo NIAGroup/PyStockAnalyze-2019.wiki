@@ -45,3 +45,6 @@ Once the feature lead creates the branch, they must share it with the team. This
 git push -u origin feature/<feature_name>
 ```
 ![feature branch push](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/gitpushbranchremote.PNG)
+
+As a result of this command, the branch is now available on GitHub for others in the collaboration team to pull. Branches may be viewed by navigating to the repository's code tab and then selecting the branches option. This will display:
+![remote branch](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/git_branchongithub.PNG)
