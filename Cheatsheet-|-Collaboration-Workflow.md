@@ -16,6 +16,14 @@ The process of collaborating on a feature is broken down into the following high
 
 All of the above steps are described in the following sections. We will be using a subset of the git-flow commands and some Django commands to support this workflow.
 
-# Organizing Clusters
-Week-to-week we will form feature/collaboration clusters. These are teams of several individuals working together to complete a feature. They will define requirements, goals and expected completion timelines. Furthermore, these teams will select a point-person who will own the **[issue](https://github.com/NIAGroup/PyStockAnalyze-2019/issues)** associated with the feature. Issues are displayed in the 
+# Organizing Cluster Teams
+Week-to-week we will form feature/collaboration clusters. These are teams of several individuals working together to complete a feature. The list of collaborators must be posted by one of the team members within the slack chat each week. They will define requirements, goals and expected completion timelines. Furthermore, these teams will select a point-person who will own the **[issue](https://github.com/NIAGroup/PyStockAnalyze-2019/issues)** associated with the feature. Issues are displayed on the issues page:
+* https://github.com/NIAGroup/PyStockAnalyze-2019/issues
+
+Each cluster team will deliver the following:
+* [Slack] A list of the collaborators' GitHub IDs indicating the lead's ID first
+* [Slack] Feature branch name and associated issue
+* [GitHub] Created feature branch available on remote until feature finished
+
+# Creating 
 
