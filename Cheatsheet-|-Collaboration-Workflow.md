@@ -21,9 +21,27 @@ Week-to-week we will form feature/collaboration clusters. These are teams of sev
 * https://github.com/NIAGroup/PyStockAnalyze-2019/issues
 
 Each cluster team will deliver the following:
-* [Slack] A list of the collaborators' GitHub IDs indicating the lead's ID first
-* [Slack] Feature branch name and associated issue
-* [GitHub] Created feature branch available on remote until feature finished
+* **Slack** | A list of the collaborators' GitHub IDs indicating the lead's ID first
+* **Slack** | Feature branch name and associated issue
+* **GitHub** | Created feature branch available on remote until feature finished
 
-# Creating 
+# Creating Feature Branch
+The team lead creates the feature, **<feature_name>**, by executing the following:
+```
+git checkout develop
+git flow feature start <feature_name>
+```
+![feature start](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/gitflow_featurestart.PNG)
 
+These commands creates a new branch, **<feature_name>**, that is based on the develop branch and begins working on it (checks it out). Never work directly on the develop branch or master branch--always branch features off of the **develop** branch and then merge them back into the develop branch when they are completed. To view the current branch you are working on:
+```
+git branch
+```
+![git branch](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/gitbranch.PNG)
+
+# Sharing Feature Branch
+Once the feature lead creates the branch, they must share it with the team. This is done by publishing the branch to the remote repository:
+```
+git push -u origin feature/<feature_name>
+```
+![feature branch push](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/gitpushbranchremote.PNG)
