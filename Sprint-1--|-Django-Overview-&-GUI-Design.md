@@ -30,7 +30,7 @@ The PyStockAnalyze repository is structured as follows:
 * **src/sandbox/** The folder in which all learning modules/exercises should be done--all files in this folder are ignored from the git history, making it an ideal place to work on experiments without having to be afraid of accidentally committing those changes into the project repository
 * **src/pysdjango/** Contains the manage.py
 * **src/pysdjango/pysdjango/** The main project folder--contains all of the applications and modules that are part of the project
-* **src/pysdjango/pysdjango/** Files that are to be used in the project but not to be uploaded onto the git repo are to be stored here.
+* **src/pysdjango/pysdjango/** Files that are to be used in the project but not to be uploaded onto the git repo are to be stored here
 
 
 ## Assigning Issues
