@@ -23,6 +23,7 @@ This implies that our Django applications will be comprised of the following fil
 * **models.py** - ORM data models
 * **static/** - Static content such as image files, scripts, and CSS files
 * **templates/** - Web display template files
+* **migrations/** - ORM data model migrations
 
 ## Anatomy of Feature
 ![Feature structure](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/app-structure.png)
