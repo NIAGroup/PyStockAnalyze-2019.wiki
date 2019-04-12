@@ -1,6 +1,8 @@
 # Overview
 This describes all the basic steps required to collaborate on a feature for this project. This assumes that the user already has access to a cloned repository and the virtual environment.
 
+![Git flow](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/gitflow.png)
+
 The process of collaborating on a feature is broken down into the following high-level steps:
 1. Organize a group of collaborators and identify a lead
 2. The lead creates a base reference branch for the feature
