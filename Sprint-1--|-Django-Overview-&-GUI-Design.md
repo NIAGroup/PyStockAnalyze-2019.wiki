@@ -17,7 +17,6 @@ Once you're comfortable, feel free to practice as much as you like. The Sandbox 
 
 
 # PyStockAnalyze Environment Cheat Sheet
-
 ## Repository Organization
 The PyStockAnalyze repository is structured as follows:
 
@@ -41,6 +40,10 @@ https://help.github.com/en/articles/assigning-issues-and-pull-requests-to-other-
 ## Git Flow Cheat Sheet
 * Navigate to the following issue, assign it to yourself, and complete the videos/exercises
 https://github.com/NIAGroup/PyStockAnalyze-2019/issues/33
+
+## PyStockAnalyze Collaboration Workflow
+The following wiki page explains all the steps to working together on a team for this project:
+https://github.com/NIAGroup/PyStockAnalyze-2019/wiki/Cheatsheet-%7C-Collaboration-Workflow
 
 # Django Framework Overview
 * Navigate to the following link and complete the instructions in the video series
