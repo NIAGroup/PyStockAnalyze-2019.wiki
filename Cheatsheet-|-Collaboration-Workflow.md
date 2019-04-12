@@ -39,6 +39,26 @@ git branch
 ```
 ![git branch](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/gitbranch.PNG)
 
+## 2.i | Creating Django Application
+Applications are created by running the following from within the **src/pysdjango/** folder:
+```
+manage startapp <app_name>
+```
+![django create first app](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/django_create_app.PNG)
+
+Note that a new folder is created called **app_name**. A description of what is all contained in an application is described here:
+* https://docs.djangoproject.com/en/2.2/intro/tutorial01/
+
+Next the files must be committed to the branch so that they can start being tracked by git:
+```
+git add <app_name>/
+```
+
+Commit the files so that they are a part of the local git history for the new feature branch
+```
+git commit -m "<message to describe what new feature is being added>"
+```
+
 # 3 | Sharing Feature Branch
 Once the feature lead creates the branch, they must share it with the team. This is done by publishing the branch to the remote repository:
 ```
