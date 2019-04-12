@@ -19,8 +19,11 @@ Once you're comfortable, feel free to practice as much as you like. The Sandbox 
 # PyStockAnalyze Environment Cheat Sheet
 
 ## Repository Organization
-*TBD* | Will add figures here tonight
+The PyStockAnalyze repository is structured as follows:
+
 ![PyStockAnalyze repository directory structure](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/folder_structure.png)
+
+* **build/** | Contains the build virtual python environment in which all of the necessary packages required for the project have been installed
 
 
 ## Assigning Issues
