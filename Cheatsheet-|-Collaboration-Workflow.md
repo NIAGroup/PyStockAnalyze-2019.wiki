@@ -69,7 +69,7 @@ git push -u origin feature/<feature_name>
 As a result of this command, the branch is now available on GitHub for others in the collaboration team to pull. Branches may be viewed by navigating to the repository's code tab and then selecting the branches option. This will display:
 ![remote branch](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/git_branchongithub.PNG)
 
-# 4 | Checkout Remote Branch
+# 4 | Checkout (Remote) Feature Branch
 Collaborators can begin working on a feature by checking it out from the remote repository:
 ```
 git pull
@@ -78,6 +78,13 @@ git checkout feature/<feature_name>
 ![git flow checkout feature](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/github_checkoutfeature.PNG)
 
 # 5 | Useful Git Commands
+GitHub is a powerful version management system that can be somewhat daunting to use at times. However, most productive work can be done by using a very small subset of the commands available in git. We've listed some of those key commands here (along with comments describing the commands):
+```
+git fetch # Grabs all the history updates from the remote repository
+git pull # Grabs all the history updates from the remote repository and attempts to merge them into your repository
+
+```
+
 # 6 | Validating Feature
 There are no strict testing requirements for this project, but this will always be an item that is tracked for each milestone. Users interested in working on unit testing can begin learning how to do so here:
 https://docs.djangoproject.com/en/2.2/topics/testing/
