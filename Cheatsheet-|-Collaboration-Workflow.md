@@ -100,6 +100,14 @@ git fetch
 # Grabs history updates from remote repository and merge them
 git pull
 
+# Start new feature
+git checkout feature/<feature_name>
+git flow feature start <feature_name>
+
+# Complete feature (delete feature branch)
+git checkout feature/<feature_name>
+git flow feature finish
+
 # Submit branch_1's changes to remote
 git checkout branch_1
 git push
@@ -125,3 +133,8 @@ https://www.youtube.com/watch?v=xSv_m3KhUO8
 
 
 # 7 | Completing Feature
+The feature owner completes the feature by wrapping up all the team's commits and pulling everyone's changes then executing the following git flow commands:
+```
+git flow feature finish
+git push
+```
