@@ -4,7 +4,7 @@ Welcome to the PyStockAnalyze wiki. We will be uploading notes, documentation, c
 
 
 # Sprints/Sessions
-[Sprint 1 | Django Overview & GUI Design](https://github.com/NIAGroup/PyStockAnalyze-2019/wiki/Sprint-1--%7C-Django-Overview-&-GUI-Design)
+> 1. [Sprint 1 | Django Overview & GUI Design](https://github.com/NIAGroup/PyStockAnalyze-2019/wiki/Sprint-1--%7C-Django-Overview-&-GUI-Design)
 
 # Cheatsheet Listing
 > 1. [Environment Setup Q/A](https://github.com/NIAGroup/PyStockAnalyze-2019/wiki/Cheatsheet-%7C-Virtual-Environment-and-Build-Flow)
