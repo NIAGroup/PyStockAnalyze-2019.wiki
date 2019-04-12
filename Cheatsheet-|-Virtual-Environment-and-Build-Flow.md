@@ -91,7 +91,7 @@ alias gits='git flow feature start'
 alias gite='git flow feature finish'
 ```
 
-
-
-
 # 5 | Slack + GitHub
+1. Why did you make me install both GitHub AND Slack?
+   1. We had you install GitHub to get access to the code, which was the minimum requirement to make this project do-able
+   2. We had you install Slack because we needed a channel to communicate through and Slack was a great candidate since it is free and integrates with Git (posts commits from GitHub into the chat automatically)
