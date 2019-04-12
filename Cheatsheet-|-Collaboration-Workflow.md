@@ -16,7 +16,7 @@ The process of collaborating on a feature is broken down into the following high
 
 All of the above steps are described in the following sections. We will be using a subset of the git-flow commands and some Django commands to support this workflow.
 
-# Organizing Cluster Teams
+# 1 | Organizing Cluster Teams
 Week-to-week we will form feature/collaboration clusters. These are teams of several individuals working together to complete a feature. The list of collaborators must be posted by one of the team members within the slack chat each week. They will define requirements, goals and expected completion timelines. Furthermore, these teams will select a point-person who will own the **[issue](https://github.com/NIAGroup/PyStockAnalyze-2019/issues)** associated with the feature. Issues are displayed on the issues page:
 * https://github.com/NIAGroup/PyStockAnalyze-2019/issues
 
@@ -25,7 +25,7 @@ Each cluster team will deliver the following:
 * **Slack** | Feature branch name and associated issue
 * **GitHub** | Created feature branch available on remote until feature finished
 
-# Creating Feature Branch
+# 2 | Creating Feature Branch
 The team lead creates the feature, **<feature_name>**, by executing the following:
 ```
 git checkout develop
@@ -39,7 +39,7 @@ git branch
 ```
 ![git branch](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/gitbranch.PNG)
 
-# Sharing Feature Branch
+# 3 | Sharing Feature Branch
 Once the feature lead creates the branch, they must share it with the team. This is done by publishing the branch to the remote repository:
 ```
 git push -u origin feature/<feature_name>
@@ -48,3 +48,23 @@ git push -u origin feature/<feature_name>
 
 As a result of this command, the branch is now available on GitHub for others in the collaboration team to pull. Branches may be viewed by navigating to the repository's code tab and then selecting the branches option. This will display:
 ![remote branch](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/git_branchongithub.PNG)
+
+# 4 | Checkout Remote Branch
+Collaborators can begin working on a feature by checking it out from the remote repository:
+```
+git pull
+git checkout feature/<feature_name>
+```
+![git flow checkout feature](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/github_checkoutfeature.PNG)
+
+# 5 | Useful Git Commands
+# 6 | Validating Feature
+There are no strict testing requirements for this project, but this will always be an item that is tracked for each milestone. Users interested in working on unit testing can begin learning how to do so here:
+https://docs.djangoproject.com/en/2.2/topics/testing/
+
+Users can create unit test enablement feature branches to add unit tests to existing features and even go as far as adding continuous integration support.
+
+https://www.youtube.com/watch?v=xSv_m3KhUO8
+
+
+# 7 | Completing Feature
