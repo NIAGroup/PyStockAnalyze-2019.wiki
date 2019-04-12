@@ -24,6 +24,11 @@ The PyStockAnalyze repository is structured as follows:
 ![PyStockAnalyze repository directory structure](https://raw.githubusercontent.com/NIAGroup/NIAAssets/master/PyStockAnalyze-2019/folder_structure.png)
 
 * **build/** Contains the build virtual python environment in which all of the necessary packages required for the project have been installed
+* **build/pydjango-build-env/** The Python Virtual environment--this includes the **activate** script that modifies the python instance that will be called when **python** is called from the commandline
+* **tools/** Scripts required to setup the python environment for the project as well as run functions that are used often
+* **src/** All python files and assets used within the PyStockAnalyze project
+* **src/sandbox/** The folder in which all learning modules/exercises should be done--all files in this folder are ignored from the git history, making it an ideal place to work on experiments without having to be afraid of accidentally committing those changes into the project repository
+* **src/pysdjango/** Contains the manage.py 
 
 
 ## Assigning Issues
