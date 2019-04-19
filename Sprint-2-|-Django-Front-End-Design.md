@@ -1,7 +1,7 @@
 # Brief
 A website isn't much of a website until it has some finesse. You'll be adding this Finesse with web technologies--HTML/CSS and DJango templating.
 
-The goals of this sprint are:
+## Objectives
 1. Create a page that utilizes templates to make a simple dashboard
 2. Add at least one interactive component to that interface
 3. Commit the new application to develop
@@ -17,6 +17,12 @@ The following links explain how to assign and work with github issues. Start sif
 
 * https://www.youtube.com/watch?v=YshvUGgF_3o
 * https://help.github.com/en/articles/closing-issues-using-keywords
+
+## Working with Views, Forms, and Unit Testing
+Navigate to the links and complete the tutorials:
+* Views https://docs.djangoproject.com/en/2.2/intro/tutorial03/
+* Forms | https://docs.djangoproject.com/en/2.2/intro/tutorial04/
+* Unit Testing | https://docs.djangoproject.com/en/2.2/intro/tutorial05/
 
 ## AJAX and Dynamic Content
 Navigate to the following issues, assign them to yourself, and start working on the tasks
